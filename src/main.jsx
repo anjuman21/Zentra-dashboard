@@ -1,6 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App";
+import PageAnalytics from "./components/PageAnalytics";
 import "./styles.css";
 
 // Big screens: the layout is designed on a 1440 px wide frame. Above that, scale
@@ -26,5 +27,6 @@ window.addEventListener("resize", fitToScreen);
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <App />
+    <PageAnalytics />
   </React.StrictMode>
 );
