@@ -2370,6 +2370,10 @@ label.fl-menu__item {
 
 .mk-fg--btn {
   width: 100%;
+  /* A button centres its content vertically; keep the title at the top like the other cards. */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   font: inherit;
   text-align: left;
   cursor: pointer;
