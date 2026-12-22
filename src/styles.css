@@ -3049,6 +3049,22 @@ input:focus-visible {
 
 /* ═════════════ Big screens ═════════════ */
 
+/* Tables share their card's height between rows, but on tall screens a row
+   never grows past a comfortable height; the extra space stays below the last
+   row. (Some tables lift .mk-row's 64px cap for two-line cells.) */
+.mk-rows > .mk-row:not(.mk-row--head) {
+  max-height: 80px;
+}
+
+.tx-cell {
+  max-height: 72px;
+}
+
+.au-exec__item,
+.al-row {
+  max-height: 104px;
+}
+
 /* When the screen is taller than the content, the last card in each column
    grows so the page fills the height instead of leaving an empty band. */
 @media (min-width: 1280px) {

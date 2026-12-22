@@ -181,7 +181,8 @@
 
 .sg-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Two columns where a field fits its value (an email plus "Verified"), one where it doesn't. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 272px), 1fr));
   gap: 12px;
 }
 
